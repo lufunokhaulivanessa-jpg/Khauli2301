@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Head section: Contains metadata, title, and external stylesheets -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<title>Lufuno's Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievement">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header class="hero">
+    <div class="hero-img">
+        <img src="WhatsApp Image 2026-04-08 at 16.54.42 (1).jpeg" alt="My profile picture">
+    </div>
+
+    <h1>SOFTWARE DEVELOPER</h1>
+    <p>Building clean systems. Thinking beyond the code.</p>
+    <button onclick="showMessage()">View Portfolio below</button>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am Khauli Lufuno, a second-year Computer Science student at the University of Venda with a strong passion for software development and problem-solving through code. I work primarily with HTML,java, CSS, C++, and have foundational knowledge of JavaScript, with a growing focus on web development and system design. I enjoy building small, practical projects that strengthen my understanding of real-world software systems. In 2025, I placed 2nd in the Limpopo Varsity Hackathon, and in 2026 I mentored a winning team in the Techathon program, strengthening my leadership and teamwork skills. My goal is to grow into a skilled software engineer who builds impactful and scalable technology solutions.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>C++</li>
+        <li>Java</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <!-- Project Card: Simple Calculator -->
+
+    <div class="project-card">
+        <h3>Simple Calculator</h3>
+        <p>A Java-based arithmetic calculator that performs core mathematical operations including addition, subtraction, multiplication, and division. Designed with clean logic structure to strengthen understanding of object-oriented programming and user input handling. Built to improve problem-solving efficiency and foundational backend logic design.<br>
+        Tools:JAVA</p>
+    </div>
+<!-- Project Card: Student Card System -->
+    <div class="project-card">
+        <h3>Student Card System</h3>
+        <p>A Java-based campus access simulation system that mimics real-world student identification and entry control processes. The system manages student authentication, ID verification, and access validation logic. Focused on applying object-oriented principles, data handling, and system-level thinking for real-world simulation design.<br>
+        Tools used: Java</p>
+    </div>
+    <!-- Project Card: Personal Portfolio Website -->
+     <div class="project-card">
+        <h3> Personal Portfolio</h3>
+        <p>This project is a personal portfolio website designed to showcase my skills, projects, Achievements,and interest in computer science. The website introduces who I am, highlights my abilities in programming and problem solving, and displays projects I have worked on. It is built using HTML, CSS, and JavaScript to create a clean and interactive user interface. The portfolio also includes sections such as my biography, skills, and contact information, allowing visitors to learn more about my work and connect with me.
+            
+            <br>
+        Tools used:HTML,CSS,JavaScript</p>
+     </div>
+
+
+
+
+
+</section> 
+      <section id="achievement">
+    <h2>Achievements</h2>
+    <ul>
+        <li>2nd Place – Limpopo Varsity Hackathon (2025)</li>
+        <li>Winning Mentor Team – Techathon (2026)</li>
+    </ul>
+</section>
+
+
+<section id="contact">
+    <h2>Contact</h2>
+
+    <div class="contact-grid">
+
+        <div class="contact-card" onclick="openContactForm()">
+    <div class="icon">📧</div>
+    <p>SendMessage</p>
+</div>
+       <a href="mailto:lufunokhaulivanessa@gmail.com" target="_blank" class="contact-card">
+            
+ 
+<i class="fa-solid fa-envelope"></i>
+            <p>My Personal Email</p>
+        </a>
+
+
+        <a href="https://github.com/lufunokhaulivanessa-jpg" target="_blank" class="contact-card">
+            
+        <i class="fa-brands fa-github"></i>
+            <p>My github account</p>
+        </a>
+
+        <a href="https://www.linkedin.com/in/lufuno-khauli-b50ba8370?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="contact-card">
+            
+              <i class="fa-brands fa-linkedin"></i>
+            <p>LinkedIn</p>
+        </a>
+
+        <div class="contact-card">
+            <i  class="fa-solid fa-phone"></i>
+            <p>083 508 2753</p>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="likes">
+    <h2>What I Enjoy</h2>
+
+    <ul>
+        <li>Problem Solving</li>
+        <li>Building Projects</li>
+        <li>Learning New Technologies</li>
+        <li>Collaborating with Others</li>
+    </ul>
+    
+</section>
+
+<footer>
+    <p>© 2026 Lufuno Khauli | Computer Science Student</p>
+</footer>
+
+<script src="script.js"></script>
+<div id="contactModal" class="modal">
+    <div class="modal-content">
+
+        <h2>Send Me a Message</h2>
+
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea id="message" placeholder="Your Message"></textarea>
+
+        <button onclick="sendMessage()">Send</button>
+        <button class="close-btn" onclick="closeContactForm()">Close</button>
+
+    </div>
+</div>
+</body>
+</html>
